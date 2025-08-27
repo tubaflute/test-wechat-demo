@@ -1,0 +1,27 @@
+.DS_Store
+node_modules/
+miniprogram_npm/
+package-lock.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 本地配置
+project.private.config.json
+.env.local
+
+# 构建产物
+dist/
+build/

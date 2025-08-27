@@ -1,0 +1,5 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="hello-text">{{message}}</view>
+  <view class="sub-text">欢迎来到微信小程序</view>
+</view>
